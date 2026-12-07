@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e293b,100:7c3aed&height=200&section=header&text=Kadim%20%7C%20Deipedra34&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Student%20Developer%20%7C%20Robotics%20and%20Systems%20Builder&descAlignY=55&descSize=18" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&width=700&lines=FRC+%238159+Golden+Horn+%E2%80%94+Robot+Programming+%26+CAD;Building+Gatekeeper+%E2%80%94+a+Go+rate+limiter+%2F+API+gateway;Building+NetSentry+%E2%80%94+a+Python+network+IDS;Shipping+a+Pi+5+%2B+Hailo+AI+pan-tilt+tracker" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&width=700&lines=FRC+%E2%80%94+Robot+Programming+%26+CAD;Building+Gatekeeper+%E2%80%94+a+Go+rate+limiter+%2F+API+gateway;Building+NetSentry+%E2%80%94+a+Python+network+IDS;Shipping+a+Pi+5+%2B+Hailo+AI+pan-tilt+tracker" alt="Typing SVG" />
 </a>
 
 </div>
@@ -12,13 +12,12 @@
 
 ## 👋 About Me
 
-I'm a systems-minded student developer who moves comfortably between low-level infrastructure and physical hardware — from building rate limiters and intrusion detection tools to programming and CADing competition robots.
+Student developer from Istanbul. I like working close to the system, whether that's a rate limiter, a network monitor, or the code running on a robot.
 
-- 🤖 Robot programming & CAD ing on FRC (Istanbul, Turkey)
-- 🔐 Backend & systems developer with a growing focus on **cybersecurity**.
-- 🛠️ Currently building rate limiters, network intrusion detection systems, and AI-powered tracking hardware
-- 🌍 I write code and documentation in English
-- ⚡ Not a web developer by trade — but I've shipped a few production sites anyway
+- 🤖 Robot programming and CAD in FRC
+- 🔐 Backend and systems work, getting more into **cybersecurity**
+- 🛠️ Currently working on a rate limiter, a network IDS, and a Pi-based AI tracker
+- ⚡ Not really a web developer, but I've built and shipped a few sites
 
 <br/>
 
